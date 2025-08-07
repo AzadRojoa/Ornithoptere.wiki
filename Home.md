@@ -4,18 +4,18 @@ Ce projet permet de piloter un ornithoptère (ou autre dispositif) à l'aide de 
 
 ## 🚀 Lancer le projet
 
-1. Suivez le guide de configuration dans [setup.md](./setup.md) pour installer les dépendances et préparer votre environnement.
+1. Suivez le guide de configuration dans [setup](./setup) pour installer les dépendances et préparer votre environnement.
 2. Connectez vos modules et microcontrôleurs selon le schéma proposé.
 3. Déployez le code sur vos cartes à l'aide du script fourni.
 
 ## 📄 Documentation technique
 
-- [Explication du code et architecture détaillée](./code_explanation.md)
-- [Documentation des scripts de gestion et monitoring](./scripts.md)
+- [Explication du code et architecture détaillée](./code_explanation)
+- [Documentation des scripts de gestion et monitoring](./scripts)
 
 ## 📚 Ressources
 
-- [Guide de configuration](./setup.md)
+- [Guide de configuration](./setup)
 - [Documentation MicroPython](https://docs.micropython.org/en/latest/reference/repl.html)
 
 ---
