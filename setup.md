@@ -89,7 +89,7 @@ pre-commit run pytest
 git commit --no-verify
 ```
 
-Consultez le [guide de dépannage détaillé](./TROUBLESHOOTING.md) pour plus d'aide.
+Consultez le [guide de dépannage détaillé](./TROUBLESHOOTING) pour plus d'aide.
 
 </details>
 
@@ -174,8 +174,8 @@ tmux
 
 ## 📚 Liens et ressources
 
-- [Documentation technique du projet](./code_explanation.md)
-- [Documentation des scripts](./scripts.md)
-- [MicroPython REPL docs](https://docs.micropython.org/en/latest/reference/repl.html)
+- [Documentation technique du projet](./code_explanation)
+- [Documentation des scripts](./scripts)
+- [Documentation MicroPython](https:/.micropython.org/en/latest/reference/repl.html)
 - [tmux Cheat Sheet](https://github.com/rothgar/awesome-tmux)
 - [screen User Guide](https://www.gnu.org/software/screen/manual/)

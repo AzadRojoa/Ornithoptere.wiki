@@ -6,27 +6,27 @@ Ce projet permet de piloter un ornithoptère (ou autre dispositif) à l'aide de 
 
 Ce projet utilise **pre-commit** pour maintenir la qualité du code. À chaque `git commit`, votre code sera automatiquement formaté, vérifié et testé.
 
-**� Configuration requise :** Suivez le [guide de setup](./docs/setup.md) avant de commencer à développer.
+**� Configuration requise :** Suivez le [guide de setup](./setup) avant de commencer à développer.
 
 ## 🚀 Lancer le projet
 
-1. Suivez le guide de configuration dans [setup.md](./docs/setup.md) pour installer les dépendances et configurer l'environnement de développement.
+1. Suivez le guide de configuration dans [setup](./setup) pour installer les dépendances et configurer l'environnement de développement.
 2. Connectez vos modules et microcontrôleurs selon le schéma proposé.
 3. Déployez le code sur vos cartes à l'aide du script fourni.
 
 ## 📄 Documentation technique
 
-- [Explication du code et architecture détaillée](./docs/code_explanation.md)
-- [Documentation des scripts de gestion et monitoring](./docs/scripts.md)
+- [Explication du code et architecture détaillée](./code_explanation)
+- [Documentation des scripts de gestion et monitoring](./scripts)
 
 ## 📚 Ressources
 
-- [Guide de configuration et installation](./docs/setup.md) ← **Débutez ici**
+- [Guide de configuration et installation](./setup) ← **Débutez ici**
 - [Documentation MicroPython](https://docs.micropython.org/en/latest/reference/repl.html)
 
 ## 🔌 Schéma de l'ESP32
 
-![Pinout diagram](./docs/pinout.png)
+![Pinout diagram](./pinout.png)
 
 ---
 
