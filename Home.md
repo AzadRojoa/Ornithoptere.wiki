@@ -18,7 +18,7 @@ cd Ornithoptere
 
 ## 📚 Documentation
 
-- **[📖 Index de la documentation](README)** ← Commencez ici
+- **[📖 Index de la documentation](Index)** ← Commencez ici
 - **[🚀 Guide de démarrage rapide](quickstart)** ← Pour débuter
 - **[🔧 Configuration avancée](setup)** ← Pour développeurs
 - **[💻 Mode simulation PC](simulation)** ← Tester sans ESP32
