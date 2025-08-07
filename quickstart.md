@@ -69,17 +69,17 @@ source .venv/bin/activate
 
 1. **Vérifier l'installation :** `./test-install.sh`
 2. **Diagnostic détaillé :** `./scripts/check-dependencies.sh`
-3. **Consulter le dépannage :** [docs/TROUBLESHOOTING.md](TROUBLESHOOTING.md)
+3. **Consulter le dépannage :** [TROUBLESHOOTING](TROUBLESHOOTING)
 4. **Réinstaller :** `rm -rf .venv && ./install.sh`
 
 ---
 
 ## 📚 Pour aller plus loin
 
-- **[Setup avancé](setup.md)** - Configuration personnalisée
-- **[Mode simulation détaillé](simulation.md)** - Tout sur la simulation PC
-- **[Architecture du projet](code_explanation.md)** - Comment ça fonctionne
-- **[Scripts et outils](scripts.md)** - Tous les outils disponibles
+- **[Setup avancé](setup)** - Configuration personnalisée
+- **[Mode simulation détaillé](simulation)** - Tout sur la simulation PC
+- **[Architecture du projet](code_explanation)** - Comment ça fonctionne
+- **[Scripts et outils](scripts)** - Tous les outils disponibles
 
 ---
 
@@ -134,10 +134,10 @@ rm -rf .venv
 ## 📚 Documentation complète
 
 Si vous voulez plus de détails :
-- **[Guide complet](docs/setup.md)** - Toutes les options
-- **[Mode simulation](docs/simulation.md)** - Détails simulation PC
-- **[Dépannage](docs/TROUBLESHOOTING.md)** - Solutions aux problèmes
-- **[Architecture](docs/code_explanation.md)** - Comment ça marche
+- **[Guide complet](setup)** - Toutes les options
+- **[Mode simulation](simulation)** - Détails simulation PC
+- **[Dépannage](TROUBLESHOOTING)** - Solutions aux problèmes
+- **[Architecture](code_explanation)** - Comment ça marche
 
 ---
 

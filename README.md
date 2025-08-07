@@ -3,17 +3,17 @@
 ## 🎯 Par niveau d'utilisateur
 
 ### 🚀 **Débutants - Commencer ici**
-- **[Guide de démarrage rapide](quickstart.md)** - Installation et première utilisation en 5 minutes
+- **[Guide de démarrage rapide](quickstart)** - Installation et première utilisation en 5 minutes
 
 ### 👨‍💻 **Développeurs**
-- **[Guide d'installation avancé](setup.md)** - Configuration personnalisée et environnement de dev
-- **[Mode simulation PC](simulation.md)** - Tester sans hardware ESP32
-- **[Architecture et code](code_explanation.md)** - Comment fonctionne le projet
+- **[Guide d'installation avancé](setup)** - Configuration personnalisée et environnement de dev
+- **[Mode simulation PC](simulation)** - Tester sans hardware ESP32
+- **[Architecture et code](code_explanation)** - Comment fonctionne le projet
 
 ### 🔧 **Experts/Administrateurs**
-- **[Scripts et outils](scripts.md)** - Automatisation et déploiement
-- **[Audit des dépendances](dependencies.md)** - Liste complète pour réinstallation
-- **[Dépannage](TROUBLESHOOTING.md)** - Solutions aux problèmes courants
+- **[Scripts et outils](scripts)** - Automatisation et déploiement
+- **[Audit des dépendances](dependencies)** - Liste complète pour réinstallation
+- **[Dépannage](TROUBLESHOOTING)** - Solutions aux problèmes courants
 
 ---
 
@@ -21,13 +21,13 @@
 
 | Besoin | Document |
 |--------|----------|
-| **Je veux juste que ça marche** | [Guide rapide](quickstart.md) |
-| **J'ai des erreurs** | [Dépannage](TROUBLESHOOTING.md) |
-| **Je développe le projet** | [Setup avancé](setup.md) |
-| **Je veux comprendre le code** | [Architecture](code_explanation.md) |
-| **Je teste sans ESP32** | [Mode simulation](simulation.md) |
-| **Je réinstalle tout** | [Dépendances](dependencies.md) |
-| **J'utilise les scripts** | [Scripts](scripts.md) |
+| **Je veux juste que ça marche** | [Guide rapide](quickstart) |
+| **J'ai des erreurs** | [Dépannage](TROUBLESHOOTING) |
+| **Je développe le projet** | [Setup avancé](setup) |
+| **Je veux comprendre le code** | [Architecture](code_explanation) |
+| **Je teste sans ESP32** | [Mode simulation](simulation) |
+| **Je réinstalle tout** | [Dépendances](dependencies) |
+| **J'utilise les scripts** | [Scripts](scripts) |
 
 ---
 

@@ -4,11 +4,11 @@ Ce projet permet de transmettre et recevoir des commandes pour piloter un ornith
 
 ## 📖 Documentation complète
 
-- 🚀 [Guide de démarrage](quickstart.md) - Installation et première utilisation
-- 🔧 [Configuration avancée](setup.md) - Installation et configuration détaillée
-- 💻 [Mode simulation PC](simulation.md) - Testez sans ESP32 !
-- 🔧 [Scripts et outils](scripts.md) - Automatisation du déploiement
-- 🛠️ [Dépannage](TROUBLESHOOTING.md) - Résolution de problèmes
+- 🚀 [Guide de démarrage](quickstart) - Installation et première utilisation
+- 🔧 [Configuration avancée](setup) - Installation et configuration détaillée
+- 💻 [Mode simulation PC](simulation) - Testez sans ESP32 !
+- 🔧 [Scripts et outils](scripts) - Automatisation du déploiement
+- 🛠️ [Dépannage](TROUBLESHOOTING) - Résolution de problèmes
 
 ## Fonctionnalités
 

@@ -2,7 +2,7 @@
 
 Ce guide s'adresse aux développeurs qui souhaitent une configuration personnalisée ou comprendre les détails techniques.
 
-> **💡 Débutants :** Utilisez plutôt le [guide de démarrage rapide](quickstart.md)
+> **💡 Débutants :** Utilisez plutôt le [guide de démarrage rapide](quickstart)
 
 ---
 
@@ -17,7 +17,7 @@ cd Ornithoptere
 ./install.sh     # ← Solution tout-en-un
 ```
 
-**📖 Guide complet :** [docs/quickstart.md](quickstart.md)
+**📖 Guide complet :** [quickstart](quickstart)
 
 </details>
 
@@ -96,7 +96,7 @@ pre-commit run pytest
 git commit --no-verify
 ```
 
-Consultez le [guide de dépannage détaillé](./TROUBLESHOOTING.md) pour plus d'aide.
+Consultez le [guide de dépannage détaillé](./TROUBLESHOOTING) pour plus d'aide.
 
 </details>
 
@@ -183,7 +183,7 @@ tmux
 
 **Nouveau !** Vous pouvez maintenant développer et tester sans ESP32 grâce au mode simulation.
 
-📖 **Voir le guide complet :** [Mode simulation PC](./simulation.md)
+📖 **Voir le guide complet :** [Mode simulation PC](./simulation)
 
 **Avantages :**
 - ✅ Testez votre code sans hardware
@@ -194,10 +194,10 @@ tmux
 
 ## 📚 Liens et ressources
 
-- [Documentation technique du projet](code_explanation.md)
-- [Documentation des scripts](scripts.md)
-- [Liste des dépendances](dependencies.md) - Liste complète pour réinstallation
-- [Mode simulation PC](simulation.md) - Guide détaillé
+- [Documentation technique du projet](code_explanation)
+- [Documentation des scripts](scripts)
+- [Liste des dépendances](dependencies) - Liste complète pour réinstallation
+- [Mode simulation PC](simulation) - Guide détaillé
 - [MicroPython REPL docs](https://docs.micropython.org/en/latest/reference/repl.html)
 - [tmux Cheat Sheet](https://github.com/rothgar/awesome-tmux)
 - [screen User Guide](https://www.gnu.org/software/screen/manual/)

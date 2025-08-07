@@ -12,18 +12,18 @@ cd Ornithoptere
 ./install.sh
 ```
 
-📖 **[Guide complet pour débutants](docs/quickstart.md)**
+📖 **[Guide complet pour débutants](quickstart)**
 
 ---
 
 ## 📚 Documentation
 
-- **[📖 Index de la documentation](docs/README.md)** ← Commencez ici
-- **[🚀 Guide de démarrage rapide](docs/quickstart.md)** ← Pour débuter
-- **[🔧 Configuration avancée](docs/setup.md)** ← Pour développeurs
-- **[💻 Mode simulation PC](docs/simulation.md)** ← Tester sans ESP32
-- **[🛠️ Scripts et outils](docs/scripts.md)** ← Automatisation
-- **[🔍 Dépannage](docs/TROUBLESHOOTING.md)** ← Résoudre les problèmes
+- **[📖 Index de la documentation](README)** ← Commencez ici
+- **[🚀 Guide de démarrage rapide](quickstart)** ← Pour débuter
+- **[🔧 Configuration avancée](setup)** ← Pour développeurs
+- **[💻 Mode simulation PC](simulation)** ← Tester sans ESP32
+- **[🛠️ Scripts et outils](scripts)** ← Automatisation
+- **[🔍 Dépannage](TROUBLESHOOTING)** ← Résoudre les problèmes
 
 ---
 
@@ -50,4 +50,4 @@ source .venv/bin/activate
 
 ## 🔌 Schéma de l'ESP32
 
-![Pinout diagram](docs/pinout.png)
+![Pinout diagram](pinout.png)
